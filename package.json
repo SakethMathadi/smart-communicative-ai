@@ -1,0 +1,13 @@
+{
+  "name": "accessbridge-ai-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Accessible AI-assisted multimodal communication platform workspace",
+  "scripts": {
+    "dev": "powershell -ExecutionPolicy Bypass -File ./scripts/dev.ps1",
+    "test": "powershell -ExecutionPolicy Bypass -File ./scripts/test.ps1",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "test:frontend": "cd frontend && npm run test"
+  }
+}
